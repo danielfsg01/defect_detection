@@ -1,1 +1,17 @@
 *Zone.Identifier*
+
+# Dados da competição
+dataset/
+train.csv
+test.csv
+secom.data
+secom_labels.data
+
+# Arquivo de submissão
+submission.csv
+
+# Ambientes virtuais e arquivos temporários
+.venv/
+venv/
+__pycache__/
+*.py[cod]
