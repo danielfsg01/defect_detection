@@ -9,7 +9,8 @@ secom_labels.data
 
 # Arquivo de submissão
 submission.csv
-
+submission_2.csv
+submission_3.csv
 # Ambientes virtuais e arquivos temporários
 .venv/
 venv/
