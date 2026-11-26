@@ -11,8 +11,15 @@ secom_labels.data
 submission.csv
 submission_2.csv
 submission_3.csv
+submission_4.csv
+submission_5.csv
+submission_6.csv
+
 # Ambientes virtuais e arquivos temporários
 .venv/
 venv/
 __pycache__/
 *.py[cod]
+
+# notebooks desnecessarios
+tentativa.ipynb
